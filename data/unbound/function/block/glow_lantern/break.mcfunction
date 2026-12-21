@@ -1,6 +1,7 @@
 
 tp @n[type=slime,tag=unbound_glow_lantern_cube] ~ -500 ~
 kill @n[type=item_display,tag=unbound_glow_lantern_particle,distance=..0.01]
+fill ~ ~ ~ ~ ~ ~ air destroy
 
 playsound block.amethyst_cluster.break block @a[distance=..32] ~ ~ ~ .3 2
 

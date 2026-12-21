@@ -19,8 +19,7 @@
                 "minecraft:lore": [
 
 
-
-                      [{"translate":"Places an additional crop next","color": "gray","italic": false}],[{"translate":"to crops you place, and lowers","color": "gray","italic": false}],[{"translate":"the distance zombies can see you","color": "gray","italic": false}],[{"translate":"","color": "gray","italic": false}],[{"translate":"item.modifiers.head","color": "gray","italic": false}],[{"text":"-9 ","color": "blue","italic": false},{"translate":"Zombie Detection Range","color": "blue","italic": false}]
+[{"translate":"Places an additional crop next","color": "gray","italic": false}],[{"translate":"to crops you place, and lowers","color": "gray","italic": false}],[{"translate":"the distance zombies can see you","color": "gray","italic": false}],[{"translate":"","color": "gray","italic": false}],[{"translate":"item.modifiers.head","color": "gray","italic": false}],[{"text":"-30% ","color": "blue","italic": false},{"translate":"Zombie Detection Range","color": "blue","italic": false}],[{"text":"x2 ","color": "blue","italic": false},{"translate":"Crop Placement","color": "blue","italic": false}]
                   
                   
 

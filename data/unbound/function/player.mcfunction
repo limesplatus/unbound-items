@@ -23,7 +23,7 @@ execute if predicate unbound:tick/20 run function unbound:hood/a_main
 execute if entity @s[predicate=unbound:equipped/phantom_cloak] run function unbound:phantom_cloak/a_main
 
 #farmer hat
-execute if predicate unbound:tick/20 as @e[distance=..48,type=zombie,tag=unbound_zombie_decreased_range] run function unbound:farmer_hat/zombie_remove
+execute if predicate unbound:tick/20 as @e[distance=..48,type=#unbound:affected_by_farmer_hat,tag=unbound_zombie_decreased_range] run function unbound:farmer_hat/zombie_remove
 execute if predicate unbound:tick/20 if entity @s[predicate=unbound:equipped/farmer_hat] run function unbound:farmer_hat/a_main
 
 execute if entity @s[advancements={unbound:technical/place/crop=true}] run function unbound:farmer_hat/raycast
